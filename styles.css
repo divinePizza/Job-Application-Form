@@ -1,0 +1,77 @@
+:root {
+    padding: 5% 10%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 0 4px 8px gray;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 50px;
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 8%;
+    line-height: 1.6;
+    font-weight: bold;    
+}
+
+input {
+    line-height: 1.6;
+}
+
+select {
+    line-height: 1.6;
+}
+
+textarea {
+    line-height: 1.6;
+}
+
+.fieldset-options{
+    font-weight: normal;
+}
+
+.questions {
+    display: flex;
+    flex-direction: column;
+}
+
+input:required {
+    border: 1px solid red;
+    border-radius: 3px;
+}
+
+select:required {
+    border: 1px solid red;
+    border-radius: 3px;
+}
+
+textarea:required {
+    border: 1px solid red;
+    border-radius: 3px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    border-radius: 3px;
+    padding: 5px;
+    border: none;
+    line-height: 1.6;
+}
+
+button:hover {
+    background-color: midnightblue;
+    color: white;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+}
